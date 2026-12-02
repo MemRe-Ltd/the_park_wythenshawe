@@ -175,7 +175,7 @@ const home = rendered.get('/');
 const menu = home && collect(home.document, (node) => node.tagName === 'nav' && attrs(node)['aria-label'] === 'Menu')[0];
 const menuLinks = menu ? collect(menu, (node) => node.tagName === 'a' && hasClass(node, 'nhsuk-header__navigation-link')).map(flatten) : [];
 const expectedPrimary = ['Home', 'Request An Appointment / Admin Query', 'Join The Surgery', 'Patient Feedback', 'Test Results', 'Prescriptions'];
-const expectedOverflow = ['Fit notes', 'Opening times', 'Contact us', 'Services and support', 'About the practice', 'Practice news'];
+const expectedOverflow = ['Fit notes', 'Opening times', 'Contact us', 'Services and support', 'About the practice', 'Practice blog'];
 if (JSON.stringify(menuLinks.slice(0, 6)) !== JSON.stringify(expectedPrimary)) errors.push(`Primary navigation mismatch: ${JSON.stringify(menuLinks.slice(0, 6))}`);
 if (JSON.stringify(menuLinks.slice(6)) !== JSON.stringify(expectedOverflow)) errors.push(`Overflow navigation mismatch: ${JSON.stringify(menuLinks.slice(6))}`);
 

@@ -1,0 +1,28 @@
+{% from "partials/blog-topic-tags.njk" import blogTopicTags %}
+
+<ul class="nhsuk-grid-row nhsuk-card-group" role="list">
+  {% for post in posts %}
+    <li class="nhsuk-grid-column-one-third nhsuk-card-group__item">
+      <div class="nhsuk-card nhsuk-card--clickable park-blog-card">
+        {% if post.image %}
+          <img class="nhsuk-card__img" src="{{ post.image.src }}" alt="{{ post.image.alt }}" loading="lazy" decoding="async">
+        {% endif %}
+        <div class="nhsuk-card__content">
+          <h{{ cardHeadingLevel }} class="nhsuk-card__heading nhsuk-heading-s">
+            <a class="nhsuk-card__link" href="{{ post.href }}">{{ post.title }}</a>
+          </h{{ cardHeadingLevel }}>
+          {% if post.date %}
+            <p class="nhsuk-body-s nhsuk-secondary-text-colour"><time datetime="{{ post.date }}">{{ post.date | ukDate(false) }}</time></p>
+          {% endif %}
+          {% if post.description %}
+            <p class="nhsuk-card__description">{{ post.description }}</p>
+          {% endif %}
+          {% if post.byline %}
+            <p class="nhsuk-body-s park-blog-card__byline">By {{ post.byline }}</p>
+          {% endif %}
+          {{ blogTopicTags(post.topics) }}
+        </div>
+      </div>
+    </li>
+  {% endfor %}
+</ul>

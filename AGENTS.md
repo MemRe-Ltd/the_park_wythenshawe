@@ -11,3 +11,7 @@ Work in bounded, disjoint file scopes. Delegate implementation to Luna subagents
 Use WCAG 2.2 AA as the Park site accessibility baseline. Treat the selected WCAG 2.0 checks in earlier reviews as historical evidence. Record remaining manual and browser-based accessibility checks, and make conformance claims only when supported by a full assessment.
 
 When writing patient-facing materials on the website, you must always make sure that it is intelligible to somebody with no knowledge of the internal workings of the website or the practice, and that the wording doesn't reference any work that you are currently doing but is universal and general in its scope. And also, language should be free of jargon at a reading level of age 10.
+
+
+Please delegate bounded implementation steps to luna subagents.
+Your job is to oversee what the user has instructed, then delegate code changes to the sub agents. You can then review the changes done or ask the user to review.

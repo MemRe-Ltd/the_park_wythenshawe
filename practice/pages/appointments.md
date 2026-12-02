@@ -9,8 +9,6 @@ description: Request an appointment or admin help online, or call The Park Medic
 
 <div class="nhsuk-card nhsuk-card--care nhsuk-card--care--emergency"><div class="nhsuk-card__content"><h2>Call 999 or go to A&amp;E now if:</h2><p>it's a life-threatening emergency. Do not use our online form or wait for a call back.</p></div></div>
 
-See [contact details](/contact/) and [opening times](/opening-times/) if you need to speak to reception or check when the practice is open.
-
 ## Request an appointment
 
 Use the **Medical Issue** option in Accurx for a new or ongoing health problem. Online medical requests are available from **7:30am to 6:30pm on working days**. A GP triages medical requests and the practice provides a response within one working day.
@@ -40,6 +38,9 @@ If you are housebound and need a home visit, call the practice as early as possi
 ## Evening and weekend appointments
 
 Extended hours appointments are available on Tuesday and Friday evenings. Saturday appointments are available every fourth Saturday at The Park Medical Centre and other local surgeries. Ask reception which appointments are available. Saturday appointments are not for emergencies.
+
+
+See [contact details](/contact/) and [opening times](/opening-times/) if you need to speak to reception or check when the practice is open.
 
 ## Other appointment tasks
 

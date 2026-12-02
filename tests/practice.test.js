@@ -109,6 +109,20 @@ test("embed code from a known provider, or an added domain, is allowed", () => {
   assert.deepEqual(check(data).errors, []);
 });
 
+test("article frames require explicit domain approval (hazard H4)", () => {
+  const data = demoData();
+  const pages = [
+    ...demoPages,
+    {
+      slug: "news-video",
+      content: '<template><iframe src="https://www.video.example/embed/123"></iframe></template>',
+    },
+  ];
+  assert.ok(fields(check(data, pages).errors).includes("pages/news-video.md"));
+  data.trusted_embed_domains = ["www.video.example"];
+  assert.deepEqual(check(data, pages).errors, []);
+});
+
 test("practices in England must publish CQC rating and GP earnings", () => {
   const data = demoData();
   delete data.cqc;

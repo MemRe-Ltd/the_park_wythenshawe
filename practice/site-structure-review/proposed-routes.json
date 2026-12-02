@@ -516,7 +516,7 @@
     "route": "/news/",
     "currentTitle": "Practice information",
     "currentParent": "/",
-    "proposedTitle": "Practice news",
+    "proposedTitle": "Practice blog",
     "proposedParent": "/about/",
     "navigation": [
       "Browse More"
@@ -529,7 +529,7 @@
     "action": "keep-page; change grouping/links where specified",
     "url": "retain",
     "redirect": "none",
-    "rationale": "Practice news index with recent dated updates and the existing historical documents retained below.",
+    "rationale": "Practice blog index with health articles and practice updates.",
     "sourceUrls": [
       "https://www.parkmedicalcentrewythenshawe.nhs.uk/practice-updates](https://www.parkmedicalcentrewythenshawe.nhs.uk/practice-updates",
       "https://www.parkmedicalcentrewythenshawe.nhs.uk/friends-and-family-test-results](https://www.parkmedicalcentrewythenshawe.nhs.uk/friends-and-family-test-results",
@@ -1016,7 +1016,7 @@
     "action": "add-practice-news-article",
     "url": "new",
     "redirect": "none",
-    "rationale": "Dated practice-authored news article; linked from Practice news.",
+    "rationale": "Dated practice-authored news article; linked from the Practice blog.",
     "sourceUrls": [
       "https://www.parkmedicalcentrewythenshawe.nhs.uk/practice-news"
     ]
@@ -1034,7 +1034,7 @@
     "action": "add-practice-news-article",
     "url": "new",
     "redirect": "none",
-    "rationale": "Dated practice-authored activity update with image data transcribed as text; linked from Practice news.",
+    "rationale": "Dated practice-authored activity update with image data transcribed as text; linked from the Practice blog.",
     "sourceUrls": [
       "https://www.parkmedicalcentrewythenshawe.nhs.uk/practice-news"
     ]
@@ -1052,7 +1052,7 @@
     "action": "add-practice-news-article",
     "url": "new",
     "redirect": "none",
-    "rationale": "Dated practice-authored Friends and Family results; linked from Practice news.",
+    "rationale": "Dated practice-authored Friends and Family results; linked from the Practice blog.",
     "sourceUrls": [
       "https://www.parkmedicalcentrewythenshawe.nhs.uk/practice-news"
     ]

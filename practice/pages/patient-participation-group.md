@@ -13,4 +13,4 @@ The Patient Participation Group (PPG) gives patients a voice in how the practice
 
 If you would like to get involved, ask at reception for more information or call [0161&nbsp;998&nbsp;5538](tel:01619985538).
 
-You can read the practice's [past news and reports](/news/), including historical Friends and Family Test results.
+Read Friends and Family Test results on our [Practice blog](/news/).

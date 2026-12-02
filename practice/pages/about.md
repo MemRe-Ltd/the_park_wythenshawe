@@ -5,20 +5,27 @@ breadcrumbParent:
   text: The Park Medical Centre
 ---
 
-The Park Medical Centre provides NHS GP services from 434 Altrincham Road, Baguley, Wythenshawe, Manchester, M23 9AB.
+We are an NHS GP practice in Wythenshawe, Manchester. We aim to provide good care close to home when you fall ill, when you live with a long-term health condition and at every stage of life.
 
-The practice is operated by an unlimited partnership. The partners are Dr Shahla Hannan, Dr Suman Sarin and Dr Priyanka Vaidya. [See the practice team](/our-team/).
+You can find us at 434 Altrincham Road, Baguley, Wythenshawe, Manchester, M23 9AB.
 
-## About the practice
+The practice is operated by an unlimited partnership. The partners are Dr Shahla Hannan, Dr Suman Sarin and Dr Priyanka Vaidya.
 
-- [Our team](/our-team/)
+## Explore the practice
+
+<div class="park-grid park-grid--two-columns">
+  <a class="park-card" href="/our-team/"><h3>Our team</h3><p>Meet the GPs and other staff who work at the practice.</p></a>
+  <a class="park-card" href="/news/"><h3>Practice blog</h3><p>Read health articles and updates from the practice.</p></a>
+  <a class="park-card" href="/services/"><h3>Services and support</h3><p>Find local services, clinics and other support.</p></a>
+  <a class="park-card" href="/practice-policies/"><h3>Practice policies</h3><p>Read the practice’s policies and information about your rights.</p></a>
+  <a class="park-card" href="/research/"><h3>Research</h3><p>Find out about research studies at the practice.</p></a>
+  <a class="park-card" href="/artificial-intelligence/"><h3>Artificial intelligence information</h3><p>Learn about artificial intelligence.</p></a>
+</div>
+
+## More about the practice
+
 - [Training at the practice](/training/)
-- [Research](/research/)
-- [Artificial intelligence information](/artificial-intelligence/)
-- [Practice news](/news/)
 - [GP earnings declaration](/gp-earnings/)
-- [Practice policies](/practice-policies/)
-- [Services and support](/services/)
 - [Patient feedback and involvement](/feedback/)
 - [Patient Participation Group](/patient-participation-group/)
 - [Contact and find us](/contact/)
@@ -43,4 +50,3 @@ The practice's published declaration for **2024/25** states average GP earnings 
 - [Privacy notice](/privacy-notice/)
 - [Feedback and complaints](/complaints/)
 - [Accessibility](/accessibility-statement/)
-- [Practice policies, including chaperones and confidentiality](/practice-policies/)

@@ -160,6 +160,65 @@ test("only explicitly marked practice news articles use nested news routes", asy
   assert.equal(fs.existsSync(path.join(output, "news-marked-article", "index.html")), false);
 });
 
+test("the practice blog generates previews and filters only approved topics", async () => {
+  const practiceDir = path.join(tmp, "practice-with-blog");
+  fs.cpSync("tests/fixtures/demo-practice", practiceDir, { recursive: true });
+  const pages = path.join(practiceDir, "pages");
+  fs.writeFileSync(
+    path.join(pages, "news.md"),
+    "---\ntitle: Practice blog\nlayout: blog.njk\n---\n\n## Earlier reports\n\nFictional archived report.\n",
+  );
+  fs.writeFileSync(
+    path.join(pages, "index.md"),
+    "---\ntitle: Fixture home\n---\n\nFictional practice homepage.\n",
+  );
+  fs.writeFileSync(
+    path.join(pages, "news-sleep-feature.md"),
+    "---\ntitle: Sleep feature\ncard_title: A post about sleep\ndescription: A short preview about sleep.\nsubtitle: A sleep study\nbyline: The practice team\ndate: 2026-12-02\nimage: { src: /images/blog/card.webp, alt: A bedroom }\ntopics: [Sleep, Unapproved topic]\nnews_article: true\n---\n\nFull post about sleep.\n",
+  );
+  fs.writeFileSync(
+    path.join(pages, "news-practice-update.md"),
+    "---\ntitle: Fictional practice update\narticle_image: { src: /images/blog/article.webp, alt: A practice sign }\ntopics: [Practice updates]\nnews_article: true\n---\n\nFull practice update.\n",
+  );
+
+  const output = await build(practiceDir, "practice-blog-output");
+  for (const page of ["index.html", "news/index.html"]) {
+    const html = read(output, page);
+    assert.match(html, /href="\/news\/sleep-feature\/"[^>]*>\s*A post about sleep/);
+    assert.match(html, /A short preview about sleep\./);
+    assert.match(
+      html,
+      /A short preview about sleep\.[\s\S]*?By The practice team[\s\S]*?<strong class="nhsuk-tag nhsuk-tag--blue">Sleep<\/strong>/,
+    );
+    assert.doesNotMatch(html, /Full post about sleep\./);
+  }
+  const blog = read(output, "news/index.html");
+  assert.match(blog, /Fictional archived report\./);
+  assert.match(blog, /href="\/news\/" aria-current="page">All<\/a>/);
+  assert.match(blog, /href="\/news\/topics\/sleep\/">Sleep<\/a>/);
+  assert.match(blog, /href="\/news\/topics\/practice-updates\/"/);
+  assert.match(blog, /src="\/images\/blog\/card.webp" alt="A bedroom"/);
+  assert.doesNotMatch(blog, /src="\/images\/blog\/article.webp"/);
+  assert.doesNotMatch(blog, /Unapproved topic/);
+  assert.ok(!fs.existsSync(path.join(output, "news/topics/unapproved-topic/index.html")));
+  assert.ok(!fs.existsSync(path.join(output, "news/topics/food/index.html")));
+
+  const sleep = read(output, "news/topics/sleep/index.html");
+  assert.match(sleep, /href="\/news\/topics\/sleep\/" aria-current="page">Sleep<\/a>/);
+  assert.match(sleep, /href="\/news\/sleep-feature\/"/);
+  assert.doesNotMatch(sleep, /href="\/news\/practice-update\/"/);
+  const sleepArticle = read(output, "news/sleep-feature/index.html");
+  assert.match(
+    sleepArticle,
+    /A sleep study<\/p>\s*<p[^>]*>\s*By The practice team\s*<span aria-hidden="true"> · <\/span>\s*<time datetime="2026-12-02">2 December 2026<\/time>\s*<\/p>\s*<ul[^>]*aria-label="Topics">\s*<li>\s*<strong class="nhsuk-tag nhsuk-tag--blue">Sleep<\/strong>\s*<\/li>\s*<\/ul>\s*<p>Full post about sleep\./,
+  );
+  assert.doesNotMatch(sleepArticle, /src="\/images\/blog\/card.webp"/);
+  assert.doesNotMatch(sleepArticle, /Unapproved topic/);
+  const updateArticle = read(output, "news/practice-update/index.html");
+  assert.doesNotMatch(updateArticle, /src="\/images\/blog\/article.webp"/);
+  assert.match(updateArticle, /<p>Full practice update\./);
+});
+
 test("NHS.UK frontend assets are copied", () => {
   for (const asset of [
     "assets/nhsuk-frontend.min.css",

@@ -154,6 +154,10 @@ s/build      # build to _site/
 
 See [s/README.md](s/README.md) for options.
 
+Run `npm run preview:local` to build into `_site/` and preview at
+`http://localhost:8896`. The preview rebuilds when you change the practice files
+or templates.
+
 ```text
 practice/
   practice.yaml       All the practice's details. This is the file practices edit.

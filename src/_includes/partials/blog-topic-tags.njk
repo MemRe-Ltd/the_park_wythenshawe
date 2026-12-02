@@ -1,0 +1,11 @@
+{% from "nhsuk/components/tag/macro.njk" import tag %}
+
+{% macro blogTopicTags(topics) %}
+  {% if topics.length %}
+    <ul class="nhsuk-list park-blog-tags" role="list" aria-label="Topics">
+      {% for topic in topics %}
+        <li>{{ tag({ text: topic.label, colour: "blue" }) }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+{% endmacro %}

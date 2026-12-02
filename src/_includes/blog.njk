@@ -1,0 +1,32 @@
+---
+layout: base.njk
+---
+<h1>{{ title }}</h1>
+{% if not blogTopicPosts %}
+  <p class="nhsuk-lede-text">Health articles and updates from the practice.</p>
+{% endif %}
+
+{% if blog.topics.length %}
+  <nav class="park-blog-topics" aria-label="Blog topics">
+    <ul class="nhsuk-list" role="list">
+      <li><a href="/news/"{% if page.url == "/news/" %} aria-current="page"{% endif %}>All</a></li>
+      {% for topic in blog.topics %}
+        <li><a href="{{ topic.href }}"{% if page.url == topic.href %} aria-current="page"{% endif %}>{{ topic.label }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+{% endif %}
+
+{% set posts = blogTopicPosts or blog.posts %}
+{% set cardHeadingLevel = 2 %}
+{% if posts.length %}
+  {% include "partials/blog-cards.njk" %}
+{% else %}
+  <p>There are no posts at the moment.</p>
+{% endif %}
+
+{% if content %}
+  <div class="nhsuk-grid-row">
+    <div class="nhsuk-grid-column-two-thirds">{{ content | safe }}</div>
+  </div>
+{% endif %}

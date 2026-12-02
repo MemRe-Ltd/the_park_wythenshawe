@@ -14,6 +14,7 @@
     "build:demo": "rm -rf _preview && eleventy --config=eleventy.preview.config.js",
     "lint:html:demo": "html-validate \"_preview/**/*.html\"",
     "start": "eleventy --serve",
+    "preview:local": "eleventy --serve --output=_site --port=8896",
     "clean": "rm -rf _site",
     "test": "node --test",
     "lint": "npm run lint:js && npm run lint:format",

@@ -2,22 +2,49 @@
 title: The Park Medical Centre
 seo_title: The Park Medical Centre, Wythenshawe
 description: Find appointment and admin requests, repeat prescriptions, test results, registration, opening times and contact details for The Park Medical Centre in Wythenshawe.
+containerClasses: park-home-container
+mainClasses: park-home-main
 ---
 
-<div class="park-hero">
+<div class="park-home-header">
+<img class="park-home-tree" src="/images/homepage/park-tree.jpg" alt="A large tree trunk and branches in sunlight" width="1920" height="1162">
+
+<div>
+<div class="nhsuk-width-container">
+<div class="park-hero park-hero-intro">
 <p class="park-eyebrow">Baguley · Wythenshawe</p>
 <h1>The Park Medical Centre</h1>
 <p class="nhsuk-lede-text">Care and support, close to home.</p>
-<p>434 Altrincham Road, Manchester, M23 9AB<br><a href="tel:01619985538">0161&nbsp;998&nbsp;5538</a></p>
-<div>
-<a class="nhsuk-action-link" href="https://accurx.nhs.uk/patient-initiated/p84045">
-  <svg class="nhsuk-icon nhsuk-icon--arrow-right-circle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" focusable="false" aria-hidden="true">
-    <path d="M12 2a10 10 0 0 0-10 9h11.7l-4-4a1 1 0 0 1 1.5-1.4l5.6 5.7a1 1 0 0 1 0 1.4l-5.6 5.7a1 1 0 0 1-1.5 0 1 1 0 0 1 0-1.4l4-4H2A10 10 0 1 0 12 2z"/>
-  </svg>
-  <span class="nhsuk-action-link__text">
-    Request an appointment or admin help
-  </span>
+</div>
+</div>
+</div>
+</div>
+
+<div class="nhsuk-width-container">
+<div class="park-hero park-hero-contact">
+<p>434 Altrincham Road, Manchester, M23 9AB<br><span class="park-contact-links"><a href="tel:01619985538">0161&nbsp;998&nbsp;5538</a> <span aria-hidden="true">|</span> <a href="/opening-times/">Opening times</a></span></p>
+</div>
+
+<div class="park-home-banners">
+<a class="park-home-banner" href="https://accurx.nhs.uk/patient-initiated/p84045">
+  <img src="/images/homepage/contact-us-online.png" alt="Contact us online to submit a new request for an appointment or admin help" width="1920" height="481">
 </a>
+<a class="park-home-banner" href="/register/">
+  <img src="/images/homepage/register-online.jpg" alt="Register with us online to join The Park Medical Centre" width="1920" height="576">
+</a>
+<div class="park-ppg-rotator" data-ppg-rotator>
+<a class="park-ppg-rotator__link" href="/patient-participation-group/">
+  <img data-ppg-image src="/images/homepage/ppg-paper.webp" alt="Have your say. Join our Patient Participation Group" width="2172" height="724">
+</a>
+<div class="park-ppg-rotator__controls" data-ppg-controls hidden>
+  <button class="park-ppg-rotator__button" type="button" data-ppg-toggle aria-label="Pause rotation">
+    <svg data-ppg-icon-pause aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24"><path d="M7 5h4v14H7zM15 5h4v14h-4z" fill="currentColor"/></svg>
+    <svg data-ppg-icon-play aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24"><path d="M7 4v16l13-8z" fill="currentColor"/></svg>
+  </button>
+  <button class="park-ppg-rotator__button park-ppg-rotator__next" type="button" data-ppg-next aria-label="Show next banner">
+    <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>
+  </button>
+</div>
 </div>
 </div>
 
@@ -31,11 +58,11 @@ description: Find appointment and admin requests, repeat prescriptions, test res
 <a class="park-card" href="/contact/"><h3>Contact and directions</h3><p>Find the surgery, opening times and access information.</p></a>
 </div>
 
-See [opening times](/opening-times/) for the practice's regular and extended hours.
-
 ## Your practice
 
-Learn [about the practice](/about/), meet [our team](/our-team/), explore [services and support](/services/) or find [local self-referral services](/self-referrals/).
+<a class="nhsuk-button nhsuk-button--secondary" href="/about/">Learn about the practice</a>
+
+Find [local self-referral services](/self-referrals/).
 
 Read [You and Your General Practice (NHS England)](https://www.england.nhs.uk/long-read/you-and-your-general-practice-english/) for guidance on what to expect from your practice and how you can help make the best use of its services.
 
@@ -49,18 +76,21 @@ For help with symptoms, use [NHS 111 online](https://111.nhs.uk/). Find informat
 
 ### More practice information
 
-- [Support if you are homeless or do not have a permanent address](/homeless-friendly-practice/)
-- [Bereavement support](/bereavement/)
-- [Planning ahead for future care](/advanced-care-planning/)
-- [Cervical screening](/cervical-screening/) and [bowel cancer screening](/bowel-cancer-screening/)
-- [Pregnancy information](/pregnancy/) and [contraception information](/contraception/)
-- [Minor ailments and pharmacy services](/minor-ailments-scheme/)
-- [Podiatry referral information](/podiatry-referral-options/) and [prescription charges](/prescription-fees/)
-- [Artificial intelligence information](/artificial-intelligence/)
-- [Research](/research/)
-- [About the practice, including training, news and reports](/about/)
-- [Practice policies](/practice-policies/)
-- [Private services and fees](/private-services/)
-- [GP earnings](/gp-earnings/)
-- [Find your NHS number](/find-your-nhs-number/)
-- [Update your details](/update-your-details/)
+<ul class="park-info-grid" role="list">
+<li><a href="/homeless-friendly-practice/">Support if you are homeless or do not have a permanent address</a></li>
+<li><a href="/bereavement/">Bereavement support</a></li>
+<li><a href="/advanced-care-planning/">Planning ahead for future care</a></li>
+<li><a href="/cervical-screening/">Cervical screening</a></li>
+<li><a href="/bowel-cancer-screening/">Bowel cancer screening</a></li>
+<li><a href="/pregnancy/">Pregnancy information</a></li>
+<li><a href="/contraception/">Contraception information</a></li>
+<li><a href="/minor-ailments-scheme/">Minor ailments and pharmacy services</a></li>
+<li><a href="/podiatry-referral-options/">Podiatry referral information</a></li>
+<li><a href="/prescription-fees/">Prescription charges</a></li>
+<li><a href="/private-services/">Private services and fees</a></li>
+<li><a href="/gp-earnings/">GP earnings</a></li>
+<li><a href="/find-your-nhs-number/">Find your NHS number</a></li>
+<li><a href="/update-your-details/">Update your details</a></li>
+</ul>
+
+</div>

@@ -26,7 +26,7 @@
   { text: "Contact us", href: "/contact/" },
   { text: "Services and support", href: "/services/" },
   { text: "About the practice", href: "/about/" },
-  { text: "Practice news", href: "/news/" }
+  { text: "Practice blog" if blog else "Practice news", href: "/news/" }
 ] %}
 {% set currentNav = [] %}
 {% for item in navItems %}
@@ -93,7 +93,7 @@
 {% endblock %}
 
 {% block footer %}
-  {% if page.url == "/" or page.url == "/appointments/" %}
+  {% if (page.url == "/" and not blogOnHome) or page.url == "/appointments/" %}
     {% include "partials/urgent-help.njk" %}
   {% endif %}
   {% set cqcFooterColumn %}

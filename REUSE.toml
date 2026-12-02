@@ -22,6 +22,17 @@ path = ["practice/**", "tests/fixtures/**"]
 SPDX-FileCopyrightText = "2026 Marcus Baw"
 SPDX-License-Identifier = "MIT"
 
+# These blog photos come from Unsplash.
+[[annotations]]
+path = [
+  "practice/images/blog/antimicrobial-awareness-2026.webp",
+  "practice/images/blog/friends-and-family-august-2026.webp",
+  "practice/images/blog/sleep-and-your-heart.webp",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "Unsplash contributor (name unverified)"
+SPDX-License-Identifier = "LicenseRef-Unsplash"
+
 # Written content: documentation, safety documents and the practice skill.
 [[annotations]]
 path = ["*.md", "docs/**", "skill/**", "s/README.md"]

@@ -20,4 +20,4 @@ Tell us how likely you are to recommend the practice by completing the [Friends 
 
 ## Reports
 
-Read [past news and reports](/news/) for historical Friends and Family Test results and other published documents.
+Read Friends and Family Test results on our [Practice blog](/news/).

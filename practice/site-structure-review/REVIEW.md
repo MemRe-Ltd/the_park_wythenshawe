@@ -20,7 +20,7 @@ The authoritative snapshot is a fresh isolated preview build at `/tmp/park-struc
 - Every page has one main landmark, one H1 and a document language; no heading-level skips, duplicate IDs, missing image alt attributes or obviously unnamed text links in these static checks.
 - Full HTML validation passes on the isolated output. Every page has a skip link; each non-home breadcrumb has exactly one unlinked current-page label. These are static presence checks, not runtime accessibility tests.
 - No unlinked content page. `/404.html` is intentionally unlinked and must not be added to navigation to satisfy an orphan rule.
-- `/about/`, `/cookies/`, `/news/` have incoming global links but no contextual incoming links. Cookies in the footer is normal; About deserves a homepage entry and News needs a meaningful home under About and feedback reports.
+- At baseline, `/about/`, `/cookies/` and `/news/` had incoming global links only. This prompted the original proposal to link About from Home and News from About and Feedback.
 - Eleven pages have contextual inbound links only from Home: planning ahead, AI, bereavement, bowel screening, NHS number, homeless support, pregnancy, prescriptions, research, results and update details. A top task such as prescriptions is already globally prominent; this metric is a prioritisation aid, not an automatic defect.
 - Eight pages have an explicit non-Home breadcrumb parent, all Practice policies. Most other pages flatten directly to Home. Flat addresses are valid; the missed opportunity is useful semantic parents and index links, not URL depth.
 - Header has sixteen distinct destinations plus a repeated home logo link. Label/H1 differences are enumerated in `metrics.json`; case differences and Home versus practice name are expected. More meaningful mismatches include Services / NHS Advice versus Clinics and services, and multiple general-information destinations.
@@ -31,28 +31,40 @@ The source coverage matrix records 58 captured source HTML responses and 25 link
 
 1. **Menu mixes levels.** Sixteen destinations combine high-frequency tasks, indexes, individual support subjects and organisational disclosures. The count is measurable; reducing its scope is an editorial recommendation informed by NHS guidance, not a WCAG failure by itself.
 2. **Home carries too much discovery responsibility.** Several detail pages have no contextual index other than Home. Add them to existing relevant indexes before reducing homepage links. Do not remove routes or make current journeys harder to find.
-3. **Overlapping indexes lack distinct jobs.** About is organisational; Services is patient tasks and local services; Health information is authoritative NHS information; Practice policies is rights, records and policies. `/news/` currently combines a generic directory with historical 2024 reports. Propose Past news and reports, retaining those files and explicit dates; About supplies general organisational information.
+3. **Overlapping indexes lack distinct jobs.** About is organisational; Services is patient tasks and local services; Health information is authoritative NHS information; Practice policies is rights, records and policies. At baseline, `/news/` combined a generic directory with historical 2024 reports. The original proposal called this page Past news and reports. See the [Practice blog implementation](#practice-blog-implementation) for the current plan.
 4. **Policy versus organisation is inconsistent.** Training is currently nested under policies. Propose About as its canonical parent, retaining a cross-link in policies. Keep AI under About with privacy and appointment cross-links, rather than implying it is a patient service.
 5. **Duplicated facts require ownership.** About and the GP earnings page both contain earnings material, and Services summarises private work as well as the separate fees page. Keep one authoritative detailed local destination; other pages may give a short task description and link. Do not remove earnings declarations, fees or clinical/legal wording during structural work.
 
 ## Proposed hierarchy and links
 
-All existing public URLs stay unchanged. The original route map keeps its flat addresses; the later Practice news implementation adds new article routes under `/news/`. Hierarchy is expressed through index sections, breadcrumb parents and contextual links. A child can be linked from several tasks but has one canonical breadcrumb parent. Header current-page semantics should identify the current page; do not put `aria-current="page"` on a different ancestor destination. A visual section treatment may be distinct from that attribute.
+All existing public URLs stay unchanged. The original route map keeps its flat addresses; the Practice blog adds new article routes under `/news/`. Hierarchy is expressed through index sections, breadcrumb parents and contextual links. A child can be linked from several tasks but has one canonical breadcrumb parent. Header current-page semantics should identify the current page; do not put `aria-current="page"` on a different ancestor destination. A visual section treatment may be distinct from that attribute.
 
 - Home: quick links for appointments/admin, prescriptions, fit notes, results, joining, phone/contact, opening times and location; short links to Services, About and feedback. Keep the agreed urgent-help presentation on Home and Appointments and the standalone Urgent help route/footer link.
 - Appointments: booking/admin action first, then links to fit notes, changing details, results, joining and urgent help where relevant. Do not nest an unrelated health-information catalogue here.
 - Prescriptions: ordering and medication requests, with Prescription charges as a child.
 - Services and support: four scan-friendly sections on the existing page: everyday tasks (results, joining, referrals, NHS App), clinics (existing clinic information, contraception, cervical and bowel screening), support (carers, homeless support, pharmacy, podiatry), and other information (private services, Health information). Link to fit notes and changing details even though their canonical parent is Appointments. Use ordinary descriptive links; do not introduce hover submenus or duplicate full service copy.
 - Health information: NHS resource links plus Planning ahead, Pregnancy and Bereavement; keep these routes' verified source-based details. Also link these support pages directly from Services so users do not need to guess whether they count as health information.
-- About: Team, Research, Training, AI information, GP earnings, Past news and reports, Practice policies. Include CQC information and links to Contact and feedback.
+- About: Team, Research, Training, AI information, GP earnings, Practice blog, Practice policies. Include CQC information and links to Contact and feedback.
 - Practice policies: retain full standalone policy pages and original/authoritative references. Group data/records versus how the practice works. Privacy notice is canonically a child here while remaining directly available in the footer and joining journey. Keep useful existing fragment headings as compatibility anchors.
-- Feedback: clear choices for general feedback, making a complaint, participation group and historical feedback reports. Complaints page title proposed Make a complaint; retain full complaints process and feedback cross-link.
+- Feedback: clear choices for general feedback, making a complaint and joining the participation group. Complaints page title proposed Make a complaint; retain full complaints process and feedback cross-link.
 - Contact: location, phone, access and link to Opening times, with no duplication of a second hours table unless generated from the same data. Opening times also remains directly linked from Home and the footer.
 - Site utilities: Accessibility statement and Cookies remain top-level with footer links; they do not need artificial policy breadcrumbs. Add privacy-to-cookies contextual link if useful.
 
-Footer: keep Getting help with appointments, prescriptions, results, urgent help. Keep The practice with opening times, contact, joining, team; replace ambiguous Practice information link with About the practice, and include Patient feedback. Keep Policies with policy index, complaints, privacy, accessibility and cookies. Preserve compact official CQC widget. Historical reports are reached from About/Feedback, not a broad footer directory.
+Footer: keep Getting help with appointments, prescriptions, results, urgent help. Keep The practice with opening times, contact, joining, team; replace ambiguous Practice information link with About the practice, and include Patient feedback. Keep Policies with policy index, complaints, privacy, accessibility and cookies. Preserve compact official CQC widget.
 
-The original 49-route mapping follows below and is also available in `proposed-routes.csv` and `proposed-routes.json`. “Required incoming” means planned contextual links in addition to global navigation; do not interpret it as a requirement to delete other useful existing links. The later Practice news implementation supersedes the earlier Past news and reports title: `/news/` is Practice news and appears in Browse More, with dated article routes under `/news/<slug>/`; the article pages use the `/news/` breadcrumb parent. Their top-level source files use the `news-<slug>.md` naming convention and an explicit `news_article: true` front matter flag, because the practice page loader reads only top-level Markdown files. Other pages whose filenames start with `news-` keep their usual flat URLs unless marked as news articles.
+The original 49-route mapping follows below and is also available in `proposed-routes.csv` and `proposed-routes.json`. “Required incoming” means planned contextual links in addition to global navigation; do not interpret it as a requirement to delete other useful existing links.
+
+## Practice blog implementation
+
+The Practice blog uses the existing `/news/` address and appears in Browse More. It keeps existing article addresses. The blog supersedes the proposed Past news and reports index. The 2024 reports are absent from the current listing. Their download files and original source references remain recorded in the source coverage matrix.
+
+- Start with the [partner’s blog post template](../blog-post-template.md). Add each post as a top-level `practice/pages/news-<slug>.md` file. Set `news_article: true`, a `title`, a short card `description` and the Practice blog breadcrumb parent at `/news/`. Put the full post below the front matter. The build gives each article the address `/news/<slug>/`. A file prefixed with `news-` only becomes an article when explicitly marked `news_article: true`.
+- Optional fields include `subtitle` under the article title, `date` in `YYYY-MM-DD` format and `byline`. For a card picture, put the file in `practice/images/` and add `image.src` with its local `/images/…` address. Use `image.alt` to describe an informative picture and leave it empty for a decorative one. The card picture appears in listings only.
+- Choose `topics` from Sleep, Food, Exercise and Practice updates. The build ignores unknown topics when creating topic links. Ask the maintainer to add a new topic to `BLOG_TOPICS` in `eleventy.config.js`.
+- The build generates the blog cards, topic pages and up to three Home cards from the article files. It shows links only for topics with posts. Undated posts appear first, followed by dated posts newest first.
+- The antimicrobial awareness video uses the explicitly allowed `www.youtube-nocookie.com` iframe and includes a direct YouTube link. The iframe loads lazily and may contact YouTube before the reader presses Play. For the embed validation and remaining browser checks, see the [clinical safety hazard log](../../docs/clinical-safety/hazard-log.md#practice-blog-video).
+
+The blog listing was visually checked at 390, 768 and 1440 pixels. Manual checks still needed for the blog include screen-reader navigation, keyboard focus through topic links and cards, and zoom and reflow. These checks form part of the WCAG 2.2 AA assessment.
 
 ## WCAG 2.2 AA baseline and remaining testing
 
@@ -68,7 +80,7 @@ Assess the applicable WCAG 2.2 A and AA criteria before publication. Use the ear
 2. Add missing links to the existing indexes and cross-links in the mapping. Verify every moved menu/home link has a permanent destination in an index before removing its old prominence. No page merge or medical/policy rewrite in this phase.
 3. Apply breadcrumb parents consistently from approved metadata. Keep the current unlinked current-page label if retaining the existing design. NHS guidance says the current page is not needed in breadcrumbs; its presence alone is not a defect. Test mobile Back to parent separately. Change Training parent with a retained policy-index cross-link.
 4. Rationalise the additional menu links and footer using the approved navigation option. Preserve the user's six primary labels until explicitly approved otherwise. Standardise labels for additional links in sentence case with terms consistent with their destination headings.
-5. Give News its historical-record purpose and remove its duplicate directory introduction. Keep dated reports and downloads. Consolidate repeated earnings/private-fee summaries only after checking source parity and ownership.
+5. Use the existing News address for the Practice blog. Preserve existing historical document download addresses. Consolidate repeated earnings/private-fee summaries only after checking source parity and ownership.
 6. Rebuild in an isolated directory, compare route/file/ID manifests and source coverage, run deterministic checks, then accessibility and task testing. Present changes for practice sign-off; do not publish as part of this review.
 
 ## Deterministic acceptance criteria for later work
@@ -86,7 +98,7 @@ Assess the applicable WCAG 2.2 A and AA criteria before publication. Use the ear
 
 - Keep the six primary labels plus five overflow destinations (recommended first phase under current constraints), or adopt the NHS England six-category menu as a later option?
 - Accept the proposed canonical parents, particularly Training under About, joining/results under Services, and pregnancy/bereavement/planning under Health information with direct Services cross-links?
-- Accept Past news and reports for `/news/`, and Make a complaint for `/complaints/`? Existing document addresses and full complaint content remain.
+- Accept Make a complaint for `/complaints/`? Retain existing document addresses and full complaint content.
 
 No new clinical facts or service availability decisions are made by this plan. Outstanding earnings declaration/content-review checks continue to block the production build; this review uses the existing draft-preview mechanism without guessing values.
 
@@ -135,7 +147,7 @@ Run the commands recorded in `provenance.json` from the project root. `audit.mjs
 | / | The Park Medical Centre / none | The Park Medical Centre / none | primary | system/home | keep-page; change grouping/links where specified; retain |
 | /it-policy/ | Information technology policy / /practice-policies/ | Information technology policy / /practice-policies/ | contextual only | /practice-policies/ | keep-page; change grouping/links where specified; retain |
 | /minor-ailments-scheme/ | Pharmacy services / / | Pharmacy services / /services/ | contextual only | /services/ | keep-page; change grouping/links where specified; retain |
-| /news/ | Practice information / / | Practice news / /about/ | Browse More | /about/, /feedback/, /patient-participation-group/ | keep-page; change grouping/links where specified; retain |
+| /news/ | Practice information / / | Practice blog / /about/ | Browse More | /about/, /feedback/, /patient-participation-group/ | keep-page; change grouping/links where specified; retain |
 | /nhs-app/ | NHS App / / | NHS App / /services/ | contextual only | /services/ | keep-page; change grouping/links where specified; retain |
 | /opening-times/ | Opening times / / | Opening times / /contact/ | Browse More, footer | /contact/, /, /appointments/ | keep-page; change grouping/links where specified; retain |
 | /our-team/ | Our team / / | Our team / /about/ | footer | /about/ | keep-page; change grouping/links where specified; retain |

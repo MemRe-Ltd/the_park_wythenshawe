@@ -1,11 +1,22 @@
 ---
 layout: base.njk
 ---
+{% from "partials/blog-topic-tags.njk" import blogTopicTags %}
 {#- Layout for simple content pages, including Markdown pages in practice/pages -#}
 <div class="nhsuk-grid-row">
   <div class="nhsuk-grid-column-two-thirds">
     {% if title %}<h1>{{ title }}</h1>{% endif %}
-    {% if lede %}<p class="nhsuk-lede-text">{{ lede }}</p>{% endif %}
+    {% set intro = lede or (subtitle if news_article) %}
+    {% set hasArticleMetadata = news_article and (byline or articlePublicationDate) %}
+    {% if intro %}<p class="nhsuk-lede-text{% if hasArticleMetadata %} nhsuk-u-margin-bottom-1{% endif %}">{{ intro }}</p>{% endif %}
+    {% if hasArticleMetadata %}
+      <p class="nhsuk-body-s nhsuk-secondary-text-colour">
+        {% if byline %}By {{ byline }}{% endif %}
+        {% if byline and articlePublicationDate %}<span aria-hidden="true"> · </span>{% endif %}
+        {% if articlePublicationDate %}<time datetime="{{ articlePublicationDate }}">{{ articlePublicationDate | ukDate(false) }}</time>{% endif %}
+      </p>
+    {% endif %}
+    {% if articleTopics.length %}{{ blogTopicTags(articleTopics) }}{% endif %}
     {{ content | safe }}
   </div>
 </div>

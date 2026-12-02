@@ -1,12 +1,13 @@
 ---
 title: August 2026 Update
+description: Practice activity figures for August, including calls, appointments, online requests and home visits.
+date: "2026-09-01"
+topics: [Practice updates]
 news_article: true
 breadcrumbParent:
   href: /news/
-  text: Practice news
+  text: Practice blog
 ---
-
-**1 September 2026**
 
 The practice’s August 2026 update shared figures about patient numbers, calls, appointments, online requests, clinical documents and home visits.
 
