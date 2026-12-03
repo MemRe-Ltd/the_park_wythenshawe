@@ -53,7 +53,7 @@ mainClasses: park-home-main
 <a class="park-card" href="/appointments/"><h3>Appointments</h3><p>Request care, get admin help or cancel an appointment.</p></a>
 <a class="park-card" href="/prescriptions/"><h3>Prescriptions</h3><p>Order repeat medication and ask a medication question.</p></a>
 <a class="park-card" href="/test-results/"><h3>Test results</h3><p>Find out how to see and request your results.</p></a>
-<a class="park-card" href="/register/"><h3>Register with The Park</h3><p>Register online or ask reception for a paper form.</p></a>
+<a class="park-card" href="/track-my-referral/"><h3>Track my referral</h3><p>Check a referral, change an appointment or get help with a referral.</p></a>
 <a class="park-card" href="/fit-notes/"><h3>Fit notes</h3><p>Request a fit note through the admin service.</p></a>
 <a class="park-card" href="/contact/"><h3>Contact and directions</h3><p>Find the surgery, opening times and access information.</p></a>
 </div>

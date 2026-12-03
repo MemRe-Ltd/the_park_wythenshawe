@@ -31,7 +31,8 @@ A phlebotomy clinic is held on Tuesday mornings, excluding bank holidays. Ask re
 
 ## Support and tasks
 
-- [Local self-referrals and referral tracking](/self-referrals/)
+- [Local self-referrals](/self-referrals/)
+- [Track my referral](/track-my-referral/)
 - [Podiatry referral information](/podiatry-referral-options/)
 - [Minor ailments information](/minor-ailments-scheme/)
 - [Fit notes](/fit-notes/)
