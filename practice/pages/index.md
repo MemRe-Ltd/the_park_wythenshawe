@@ -58,6 +58,57 @@ mainClasses: park-home-main
 <a class="park-card" href="/contact/"><h3>Contact and directions</h3><p>Find the surgery, opening times and access information.</p></a>
 </div>
 
+<h2>Get the right help at the right time</h2>
+<div class="nhsuk-grid-row park-home-health-links">
+<div class="nhsuk-grid-column-full">
+<div class="nhsuk-card park-gtkwtg-card">
+  <a class="nhsuk-card__content park-gtkwtg-card__link" href="https://gmintegratedcare.org.uk/gtkwtg/">
+    <img class="park-gtkwtg-card__image" src="/images/homepage/gtkwtg-signpost.png" alt="" width="272" height="300">
+    <div>
+      <h3 class="nhsuk-card__heading nhsuk-heading-s">Get to know where to go</h3>
+      <p class="nhsuk-card__description">Find out where to get help for different health and care needs in Greater Manchester.</p>
+    </div>
+  </a>
+</div>
+</div>
+<div class="nhsuk-grid-column-full">
+<div class="nhsuk-card nhsuk-card--clickable">
+  <div class="nhsuk-card__content">
+    <h3 class="nhsuk-card__heading nhsuk-heading-s"><a class="nhsuk-card__link" href="https://gmintegratedcare.org.uk/find-a-service/">Search for a service by A–Z</a></h3>
+    <p class="nhsuk-card__description">Search for health and care services across Greater Manchester.</p>
+  </div>
+</div>
+</div>
+</div>
+
+<h2>NHS online information</h2>
+<div class="nhsuk-grid-row park-home-health-links">
+<div class="nhsuk-grid-column-one-third">
+<div class="nhsuk-card nhsuk-card--clickable">
+  <div class="nhsuk-card__content">
+    <h3 class="nhsuk-card__heading nhsuk-heading-s"><a class="nhsuk-card__link" href="https://111.nhs.uk/">NHS 111 online</a></h3>
+    <p class="nhsuk-card__description">Get help for a health problem that needs urgent attention.</p>
+  </div>
+</div>
+</div>
+<div class="nhsuk-grid-column-one-third">
+<div class="nhsuk-card nhsuk-card--clickable">
+  <div class="nhsuk-card__content">
+    <h3 class="nhsuk-card__heading nhsuk-heading-s"><a class="nhsuk-card__link" href="https://www.nhs.uk/conditions/">NHS Conditions A to Z</a></h3>
+    <p class="nhsuk-card__description">Find information about health conditions and self-care.</p>
+  </div>
+</div>
+</div>
+<div class="nhsuk-grid-column-one-third">
+<div class="nhsuk-card nhsuk-card--clickable">
+  <div class="nhsuk-card__content">
+    <h3 class="nhsuk-card__heading nhsuk-heading-s"><a class="nhsuk-card__link" href="https://www.nhs.uk/medicines/">NHS Medicines A to Z</a></h3>
+    <p class="nhsuk-card__description">Find information about medicines.</p>
+  </div>
+</div>
+</div>
+</div>
+
 ## Your practice
 
 <a class="nhsuk-button nhsuk-button--secondary" href="/about/">Learn about the practice</a>
@@ -72,7 +123,7 @@ Your views help improve the practice. Find out about the [Patient Participation 
 
 ### Health information
 
-For help with symptoms, use [NHS 111 online](https://111.nhs.uk/). Find information about conditions and self-care in [NHS Conditions A to Z](https://www.nhs.uk/conditions/), and about medicines in [Medicines A to Z](https://www.nhs.uk/medicines/). You can also browse [health information](/health-information/) and find out about the [NHS App](/nhs-app/).
+You can also browse [health information](/health-information/) and find out about the [NHS App](/nhs-app/).
 
 ### More practice information
 
