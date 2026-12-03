@@ -56,6 +56,7 @@ online_services:
   test_results: View your results in the NHS App. If you cannot use the app, submit an online admin request or visit reception. Wait until the expected results period given at your test has passed.
 trusted_embed_domains:
   - www.youtube-nocookie.com
+  - nhs-gp-catchment.scwcsu.nhs.uk
 team:
   - group: Doctors
     people:

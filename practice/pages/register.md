@@ -16,6 +16,8 @@ If you have any questions, call [0161&nbsp;998&nbsp;5538](tel:01619985538).
 
 ## Practice area
 
+<iframe title="Practice area postcode search" src="https://nhs-gp-catchment.scwcsu.nhs.uk/catchment-embed/?odscode=P84045" style="width: 100%;" height="400" loading="lazy"></iframe>
+
 Contact reception to check the practice area before registering. The practice also accepts some out-of-area registrations within Greater Manchester. You must be able to travel to the surgery for in-person appointments and reviews, including immunisations and screening. You must respond to invitations and attend appointments, including appointments for children.
 
 Home visits are only available within the local area. If you become housebound outside the area, you will need to register with a practice nearer to your home.

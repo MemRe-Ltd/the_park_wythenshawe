@@ -34,6 +34,10 @@ H1/H5/H10: the requested display scope puts the shared urgent-help section on ho
 
 H4/H10: Park has explicitly added `www.youtube-nocookie.com` for the antimicrobial awareness video. The privacy-enhanced iframe loads lazily and can make third-party requests on page load or as the reader scrolls to it, before anyone presses Play. The direct YouTube link remains available without JavaScript. The build checks remote iframe hosts in practice pages against the existing allowlist. Playback, captions and keyboard use remain to be verified in a browser. No clinical-safety sign-off or change in risk rating is recorded.
 
+## Practice registration catchment checker
+
+H4/H10: The practice has confirmed this catchment-checker URL for the registration page: <https://nhs-gp-catchment.scwcsu.nhs.uk/catchment-embed/?odscode=P84045>. The embedded checker loads lazily. Provide a direct link to the checker and tell patients they can contact reception if they cannot use it. The provider's privacy and data-handling arrangements, and the accuracy and currency of its catchment information and results, still need review. The live widget needs manual and browser-based accessibility checks against the WCAG 2.2 AA baseline, including keyboard and screen-reader use, focus visibility and order, zoom and reflow, contrast, and touch target size. Automated or static checks cannot establish that the provider widget is accessible or that its results are correct. These hazards remain open; no clinical-safety or practice sign-off, hazard resolution, or change in risk rating is recorded.
+
 - Re-review ratings when the template changes in a way that affects a hazard or control.
 - Add automated accessibility testing (for example axe) to CI.
 - Consider a Content Security Policy generated from the trusted embed domains.
