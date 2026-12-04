@@ -18,4 +18,8 @@ export default [
     files: ["src/assets/**/*.js"],
     languageOptions: { globals: { ...globals.browser } },
   },
+  {
+    files: ["worker/**/*.js"],
+    languageOptions: { globals: { HTMLRewriter: "readonly" } },
+  },
 ];
