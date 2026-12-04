@@ -3,7 +3,7 @@ layout: base.njk
 ---
 {{ content | safe }}
 {% include "partials/urgent-help.njk" %}
-{% if blog.latest.length %}
+{% if not hideLatestBlog and blog.latest.length %}
   <section class="nhsuk-width-container nhsuk-u-margin-top-5" aria-labelledby="practice-blog-heading">
     <h2 id="practice-blog-heading">Practice blog</h2>
     {% set posts = blog.latest %}

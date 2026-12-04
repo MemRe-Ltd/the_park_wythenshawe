@@ -85,37 +85,37 @@
   padding-top: 0;
 }
 
-.park-gtkwtg-card__link {
+.park-home-resource-card__link {
   display: flex;
   align-items: center;
   gap: 24px;
   text-decoration: none;
 }
 
-.park-gtkwtg-card__image {
+.park-home-resource-card__image {
   display: block;
   flex: 0 0 100px;
   width: 100px;
   height: auto;
 }
 
-.park-gtkwtg-card__link h3 {
+.park-home-resource-card__link h3 {
   color: #005eb8;
   text-decoration: underline;
 }
 
-.park-gtkwtg-card__link:focus-visible {
+.park-home-resource-card__link:focus-visible {
   outline: 4px solid #ffeb3b;
   box-shadow: 0 0 0 8px #212b32;
 }
 
 @media (max-width: 40.052em) {
-  .park-gtkwtg-card__link {
+  .park-home-resource-card__link {
     align-items: flex-start;
     gap: 16px;
   }
 
-  .park-gtkwtg-card__image {
+  .park-home-resource-card__image {
     flex-basis: 80px;
     width: 80px;
   }

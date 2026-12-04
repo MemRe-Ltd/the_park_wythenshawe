@@ -4,6 +4,7 @@ seo_title: The Park Medical Centre, Wythenshawe
 description: Find appointment and admin requests, repeat prescriptions, test results, registration, opening times and contact details for The Park Medical Centre in Wythenshawe.
 containerClasses: park-home-container
 mainClasses: park-home-main
+hideLatestBlog: true
 ---
 
 <div class="park-home-header">
@@ -46,6 +47,12 @@ mainClasses: park-home-main
   </button>
 </div>
 </div>
+<a class="park-home-banner" href="/news/">
+  <img src="/images/homepage/practice-updates-banner.png" alt="Practice updates" width="2172" height="724">
+</a>
+<a class="park-home-banner" href="/services/">
+  <img src="/images/homepage/services-banner.png" alt="Services we provide" width="2172" height="724">
+</a>
 </div>
 
 <h2>How can we help?</h2>
@@ -61,9 +68,9 @@ mainClasses: park-home-main
 <h2>Get the right help at the right time</h2>
 <div class="nhsuk-grid-row park-home-health-links">
 <div class="nhsuk-grid-column-full">
-<div class="nhsuk-card park-gtkwtg-card">
-  <a class="nhsuk-card__content park-gtkwtg-card__link" href="https://gmintegratedcare.org.uk/gtkwtg/">
-    <img class="park-gtkwtg-card__image" src="/images/homepage/gtkwtg-signpost.png" alt="" width="272" height="300">
+<div class="nhsuk-card park-home-resource-card">
+  <a class="nhsuk-card__content park-home-resource-card__link" href="https://gmintegratedcare.org.uk/gtkwtg/">
+    <img class="park-home-resource-card__image" src="/images/homepage/gtkwtg-signpost.png" alt="" width="272" height="300">
     <div>
       <h3 class="nhsuk-card__heading nhsuk-heading-s">Get to know where to go</h3>
       <p class="nhsuk-card__description">Find out where to get help for different health and care needs in Greater Manchester.</p>
@@ -72,11 +79,25 @@ mainClasses: park-home-main
 </div>
 </div>
 <div class="nhsuk-grid-column-full">
-<div class="nhsuk-card nhsuk-card--clickable">
-  <div class="nhsuk-card__content">
-    <h3 class="nhsuk-card__heading nhsuk-heading-s"><a class="nhsuk-card__link" href="https://gmintegratedcare.org.uk/find-a-service/">Search for a service by A–Z</a></h3>
-    <p class="nhsuk-card__description">Search for health and care services across Greater Manchester.</p>
-  </div>
+<div class="nhsuk-card park-home-resource-card">
+  <a class="nhsuk-card__content park-home-resource-card__link" href="https://gmintegratedcare.org.uk/find-a-service/">
+    <img class="park-home-resource-card__image" src="/images/homepage/service-directory.png" alt="" width="272" height="300">
+    <div>
+      <h3 class="nhsuk-card__heading nhsuk-heading-s">Search for a service by A–Z</h3>
+      <p class="nhsuk-card__description">Search for health and care services across Greater Manchester.</p>
+    </div>
+  </a>
+</div>
+</div>
+<div class="nhsuk-grid-column-full">
+<div class="nhsuk-card park-home-resource-card">
+  <a class="nhsuk-card__content park-home-resource-card__link" href="/self-referrals/">
+    <img class="park-home-resource-card__image" src="/images/homepage/self-referrals.png" alt="" width="272" height="300">
+    <div>
+      <h3 class="nhsuk-card__heading nhsuk-heading-s">Find local self-referral services</h3>
+      <p class="nhsuk-card__description">Find services you can contact without a referral from your GP.</p>
+    </div>
+  </a>
 </div>
 </div>
 </div>
@@ -112,8 +133,6 @@ mainClasses: park-home-main
 ## Your practice
 
 <a class="nhsuk-button nhsuk-button--secondary" href="/about/">Learn about the practice</a>
-
-Find [local self-referral services](/self-referrals/).
 
 Read [You and Your General Practice (NHS England)](https://www.england.nhs.uk/long-read/you-and-your-general-practice-english/) for guidance on what to expect from your practice and how you can help make the best use of its services.
 

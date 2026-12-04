@@ -178,20 +178,43 @@ test("the practice blog generates previews and filters only approved topics", as
   );
   fs.writeFileSync(
     path.join(pages, "news-practice-update.md"),
-    "---\ntitle: Fictional practice update\narticle_image: { src: /images/blog/article.webp, alt: A practice sign }\ntopics: [Practice updates]\nnews_article: true\n---\n\nFull practice update.\n",
+    "---\ntitle: Fictional practice update\narticle_image: { src: /images/blog/article.webp, alt: A practice sign }\ndate: 2026-12-01\ntopics: [Practice updates]\nnews_article: true\n---\n\nFull practice update.\n",
   );
+  for (const [slug, date] of [
+    ["practice-update-newest", "2026-12-03"],
+    ["practice-update-middle", "2026-11-30"],
+    ["practice-update-oldest", "2026-11-29"],
+  ]) {
+    fs.writeFileSync(
+      path.join(pages, `news-${slug}.md`),
+      `---\ntitle: ${slug}\ndate: ${date}\ntopics: [Practice updates]\nnews_article: true\n---\n\nFull ${slug}.\n`,
+    );
+  }
 
   const output = await build(practiceDir, "practice-blog-output");
-  for (const page of ["index.html", "news/index.html"]) {
-    const html = read(output, page);
-    assert.match(html, /href="\/news\/sleep-feature\/"[^>]*>\s*A post about sleep/);
-    assert.match(html, /A short preview about sleep\./);
-    assert.match(
-      html,
-      /A short preview about sleep\.[\s\S]*?By The practice team[\s\S]*?<strong class="nhsuk-tag nhsuk-tag--blue">Sleep<\/strong>/,
-    );
-    assert.doesNotMatch(html, /Full post about sleep\./);
-  }
+  const blogIndex = read(output, "news/index.html");
+  assert.match(blogIndex, /href="\/news\/sleep-feature\/"[^>]*>\s*A post about sleep/);
+  assert.match(blogIndex, /A short preview about sleep\./);
+  assert.match(
+    blogIndex,
+    /A short preview about sleep\.[\s\S]*?By The practice team[\s\S]*?<strong class="nhsuk-tag nhsuk-tag--blue">Sleep<\/strong>/,
+  );
+  assert.doesNotMatch(blogIndex, /Full post about sleep\./);
+  const home = read(output, "index.html");
+  assert.match(home, /<h2 id="practice-blog-heading">Practice blog<\/h2>/);
+  assert.match(home, /A post about sleep/);
+  assert.match(home, /Fictional practice update/);
+  assert.doesNotMatch(home, /practice-updates-heading/);
+  fs.writeFileSync(
+    path.join(pages, "index.md"),
+    "---\ntitle: Fixture home\nhideLatestBlog: true\n---\n\nFictional practice homepage with blog cards hidden.\n",
+  );
+  const hiddenOutput = await build(practiceDir, "practice-blog-hidden-home-output");
+  const hiddenHome = read(hiddenOutput, "index.html");
+  assert.doesNotMatch(hiddenHome, /practice-blog-heading/);
+  assert.doesNotMatch(hiddenHome, /A post about sleep/);
+  assert.doesNotMatch(hiddenHome, /Fictional practice update/);
+  assert.match(hiddenHome, /data-safety="urgent-help"/);
   const blog = read(output, "news/index.html");
   assert.match(blog, /Fictional archived report\./);
   assert.match(blog, /href="\/news\/" aria-current="page">All<\/a>/);

@@ -289,9 +289,12 @@ export function configureSite(eleventyConfig, { draftPreview = false } = {}) {
       "about",
     ];
     if (replaceable.includes(page.slug)) eleventyConfig.ignores.add(`src/${page.slug}.njk`);
-    const pageFrontMatter = page.slug.startsWith("news-") ? frontMatterFor(page.content) : {};
+    const pageFrontMatter =
+      page.slug.startsWith("news-") || page.slug === "index" ? frontMatterFor(page.content) : {};
     const newsArticleSlug =
-      pageFrontMatter.news_article === true ? page.slug.slice("news-".length) : null;
+      page.slug.startsWith("news-") && pageFrontMatter.news_article === true
+        ? page.slug.slice("news-".length)
+        : null;
     const post = blogEnabled && newsArticleSlug ? blogPost(newsArticleSlug, pageFrontMatter) : null;
     if (post) blogPosts.push(post);
     let layout = "page.njk";
@@ -300,6 +303,7 @@ export function configureSite(eleventyConfig, { draftPreview = false } = {}) {
     eleventyConfig.addTemplate(`practice-pages/${page.slug}.md`, page.content, {
       layout,
       blogOnHome: layout === "blog-home.njk",
+      hideLatestBlog: pageFrontMatter.hideLatestBlog === true,
       articlePublicationDate: post?.date,
       articleTopics: post?.topics,
       permalink:
