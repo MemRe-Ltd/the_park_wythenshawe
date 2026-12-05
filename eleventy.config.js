@@ -362,7 +362,7 @@ export function configureSite(eleventyConfig, { draftPreview = false } = {}) {
   if (fs.existsSync(imagesDir)) {
     eleventyConfig.addPassthroughCopy({ [imagesDir]: "images" });
   }
-  eleventyConfig.addWatchTarget(practiceDir);
+  eleventyConfig.addWatchTarget(practiceDir, { resetConfig: true });
 
   // Lets the same build work at a domain root or in a sub folder, such as
   // https://pacharanero.github.io/open-gp-practice-website/

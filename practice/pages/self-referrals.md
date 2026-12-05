@@ -4,14 +4,14 @@ breadcrumbParent:
   href: /services/
   text: Services and support
 ---
+[Mental health](/mental-health/)
+
 You can contact the services below yourself. You do not need a referral from your GP.
 
 ## Local services
 
 - [Support for adults who experienced abuse in childhood](https://napac.org.uk/calling-our-support-line/)
-- [Anxiety](https://www.parkmedicalcentrewythenshawe.nhs.uk/anxiety)
 - [Carers](https://www.carersmanchester.org.uk/)
-- [Depression](https://www.parkmedicalcentrewythenshawe.nhs.uk/depression)
 - [Dressing clinic](https://www.parkmedicalcentrewythenshawe.nhs.uk/dressing-clinic)
 - [Drugs and alcohol](https://www.changegrowlive.org/service/manchester-drug-alcohol)
 - [Maternity services at Saint Mary's Hospital](https://mft.nhs.uk/saint-marys/services/maternity-services-obstetrics/)

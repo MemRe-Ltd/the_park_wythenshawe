@@ -7,6 +7,11 @@ news_article: true
 breadcrumbParent:
   href: /news/
   text: Practice blog
+image:
+  src: /images/blog/August-Update-2026.avif
+  alt: ""
+  source: https://plus.unsplash.com/premium_photo-1663931932687-c4c2366a5c61?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D
+
 ---
 
 The practice’s August 2026 update shared figures about patient numbers, calls, appointments, online requests, clinical documents and home visits.

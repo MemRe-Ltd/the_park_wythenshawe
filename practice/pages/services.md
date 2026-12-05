@@ -5,8 +5,7 @@ breadcrumbParent:
   text: The Park Medical Centre
 ---
 
-For information about the practice, visit [About the practice](/about/).
-
+Find information about the services we offer here at the Park, plus other ways you can get help.
 ## Clinics
 
 ### Practice nurse clinics

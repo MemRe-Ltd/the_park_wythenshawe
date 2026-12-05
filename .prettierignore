@@ -1,6 +1,7 @@
 _site/
 _preview/
 node_modules/
+.wrangler/
 package-lock.json
 # Nunjucks templates are not supported by Prettier.
 *.njk

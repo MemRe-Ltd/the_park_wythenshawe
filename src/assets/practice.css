@@ -85,42 +85,6 @@
   padding-top: 0;
 }
 
-.park-home-resource-card__link {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  text-decoration: none;
-}
-
-.park-home-resource-card__image {
-  display: block;
-  flex: 0 0 100px;
-  width: 100px;
-  height: auto;
-}
-
-.park-home-resource-card__link h3 {
-  color: #005eb8;
-  text-decoration: underline;
-}
-
-.park-home-resource-card__link:focus-visible {
-  outline: 4px solid #ffeb3b;
-  box-shadow: 0 0 0 8px #212b32;
-}
-
-@media (max-width: 40.052em) {
-  .park-home-resource-card__link {
-    align-items: flex-start;
-    gap: 16px;
-  }
-
-  .park-home-resource-card__image {
-    flex-basis: 80px;
-    width: 80px;
-  }
-}
-
 .park-blog-topics ul {
   display: flex;
   flex-wrap: wrap;
@@ -243,6 +207,23 @@
 
 .park-home-banner {
   display: block;
+}
+
+.park-home-banner--contact {
+  position: relative;
+}
+
+.park-home-banner__text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+  border: 0;
 }
 
 .park-home-banner img {
@@ -371,6 +352,18 @@
   text-decoration: none;
 }
 
+.park-card--purple {
+  border-bottom-color: #330072;
+}
+
+.park-card--nhs {
+  border-bottom-color: #005eb8;
+}
+
+.park-grid--nhs {
+  grid-auto-rows: 1fr;
+}
+
 .park-card h3 {
   color: #005eb8;
   text-decoration: underline;
@@ -461,6 +454,60 @@
 
   .park-home-header {
     min-height: 200px;
+  }
+
+  .park-home-banner--contact {
+    box-sizing: border-box;
+    min-height: 160px;
+    padding: 24px;
+    background: #00857a;
+    color: #ffffff;
+    text-decoration: none;
+  }
+
+  .park-home-banner--contact img {
+    display: none;
+  }
+
+  .park-home-banner--contact .park-home-banner__text {
+    position: static;
+    display: flex;
+    width: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    clip: auto;
+    clip-path: none;
+    white-space: normal;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .park-home-banner--contact .park-home-banner__text span:first-child {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .park-home-banner--contact .park-home-banner__text span:nth-child(2) {
+    align-self: flex-start;
+    border-radius: 999px;
+    padding: 10px 20px;
+    background: #ffffff;
+    color: #212b32;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+
+  .park-home-banner--contact .park-home-banner__text span:last-child {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .park-home-banner--contact:focus {
+    background: #006b63;
+    color: #ffffff;
   }
 
   .park-hero-intro {

@@ -1,7 +1,7 @@
 ---
 title: Antimicrobial Awareness
 card_title: Antimicrobial Awareness – Help Us Keep Antibiotics Working
-description: Dr Priyanka Vaidya shares a short video about antimicrobial resistance. The article links to NHS information.
+description: Dr Priyanka Vaidya shares a short video about antimicrobial resistance.
 image:
   src: /images/blog/antimicrobial-awareness-2026.webp
   alt: ""
