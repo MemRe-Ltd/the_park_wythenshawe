@@ -19,6 +19,7 @@ If you are not sure, ask the person one plain-English question: "Are you setting
 - [Practice website requirements (England GMS)](docs/practice-website-requirements.md) - current publication, online-presence and complaints content checks, with source/version limits.
 - [SAFETY.md](SAFETY.md) and [docs/clinical-safety/hazard-log.md](docs/clinical-safety/hazard-log.md) - clinical safety controls and the hazards they address.
 - [ROADMAP.md](ROADMAP.md) - planned work. Status checkboxes and stable `R<number>` identifiers per [house-style's roadmap conventions](https://github.com/pacharanero/house-style/blob/main/specs.md#status-markers-in-roadmaps).
+- [TODO.md](TODO.md) - the living remediation list for findings that still need a decision or action. Users and agents may add items; keep each item evidence-based and update or close it when resolved.
 - [CONTRIBUTING.md](CONTRIBUTING.md) - content rules.
 - [pacharanero/house-style](https://github.com/pacharanero/house-style) - cross-repo standards, especially `ci.md`, `clinical-safety.md`, `licensing.md` and `ui.md`.
 
