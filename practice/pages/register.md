@@ -36,8 +36,7 @@ Contact reception if you need temporary registration while away from home.
 
 The practice will contact you when your registration is approved. You will be allocated an accountable GP, but you can still see other clinicians at the practice.
 
-Find your number with the [NHS service](/find-your-nhs-number/) or visit the NHS guide to [finding your NHS number](https://www.nhs.uk/nhs-services/find-nhs-number/).
+After you have registered, see how to [update your details](/update-your-details/).
+
 
 [Privacy information for registration](/privacy-notice/)
-
-After you have registered, see how to [update your details](/update-your-details/).

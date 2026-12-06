@@ -493,7 +493,7 @@
   }
 
   .park-home-banner--contact .park-home-banner__text span:nth-child(2) {
-    align-self: flex-start;
+    align-self: center;
     border-radius: 999px;
     padding: 10px 20px;
     background: #ffffff;

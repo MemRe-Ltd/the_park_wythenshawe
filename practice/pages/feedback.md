@@ -9,7 +9,7 @@ Your views help the practice understand what is working well and what can be imp
 
 ## Friends and Family Test
 
-Tell us how likely you are to recommend the practice by completing the [Friends and Family Test](https://forms.office.com/e/Gh4WZfmkC0). This form is hosted by Microsoft Forms.
+Tell us how likely you are to recommend the practice by completing the [Friends and Family Test](https://forms.office.com/e/Gh4WZfmkC0).
 
 ## Other ways to give feedback
 

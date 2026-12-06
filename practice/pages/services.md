@@ -1,63 +1,95 @@
 ---
-title: Services and support
+title: Services
 breadcrumbParent:
   href: /
   text: The Park Medical Centre
 ---
 
-Find information about the services we offer here at the Park, plus other ways you can get help.
-## Clinics
+Find out about the services we offer at The Park Medical Centre. You can also find information about getting treatment and accessing support outside the practice.
+
+## Services at the practice
 
 ### Practice nurse clinics
 
-The practice nurse runs clinics for asthma, COPD, coronary heart disease, diabetes, smoking cessation and weight management.
+Our practice nurse runs clinics to help patients manage their health. These include:
 
-### Family planning and cervical screening
+- Asthma
+- Chronic obstructive pulmonary disease (COPD)
+- Heart disease
+- Diabetes
+- Help to stop smoking
+- Weight management
 
-The family planning clinic offers coils and implants. Contact reception for appointment information and cervical screening appointments.
+### Family planning
 
-Read about [contraception](/contraception/) and [cervical screening](/cervical-screening/).
+Our family planning clinic offers contraceptive coils and implants.
 
-### Minor surgery and joint injections
+Contact reception for information about appointments.
 
-Ask reception about minor surgery and joint injection clinics.
+Read more about [contraception](https://www.nhs.uk/contraception/) on the NHS website.
 
-For dressing appointments, contact Wythenshawe Forum Dressing Clinic on [0300&nbsp;303&nbsp;9650](tel:03003039650).
+### Joint injections
+
+We offer joint injections for some patients.
+
+You will need a GP appointment to discuss whether this treatment is suitable for you.
 
 ### Blood tests
 
-A phlebotomy clinic is held on Tuesday mornings, excluding bank holidays. Ask reception or call [0161&nbsp;998&nbsp;5538](tel:01619985538) to book.
+Our blood test clinic runs on Tuesday mornings, except on bank holidays.
 
-## Support and tasks
+To book an appointment, speak to reception or call [0161&nbsp;998&nbsp;5538](tel:01619985538).
 
-- [Local self-referrals](/self-referrals/)
-- [Track my referral](/track-my-referral/)
-- [Podiatry referral information](/podiatry-referral-options/)
-- [Minor ailments information](/minor-ailments-scheme/)
-- [Fit notes](/fit-notes/)
-- [Carers support](/carers/)
-- [NHS App](/nhs-app/)
-- [Register with the practice](/register/)
-- [Homeless support](/homeless-friendly-practice/)
-- [Test results](/test-results/)
-- [Health information](/health-information/)
-- [Planning ahead for future care](/advanced-care-planning/)
-- [Pregnancy information](/pregnancy/)
-- [Bereavement support](/bereavement/)
-- [Bowel cancer screening](/bowel-cancer-screening/)
-- [Cervical screening](/cervical-screening/)
-- [Prescription charges](/prescription-fees/)
+### Cervical screening
 
-## Non-NHS services
+Cervical screening helps prevent cervical cancer.
 
-Some work is not covered by the NHS and may attract a charge. See [private services and fees](/private-services/) for examples and contact reception about fees and availability before requesting private work.
+Contact reception to book a cervical screening appointment.
 
-## Veterans
+Read more about [cervical screening](https://www.nhs.uk/tests-and-treatments/cervical-screening/) on the NHS website.
 
-The Park Medical Centre is an accredited Veteran Friendly practice. Please let reception know if you have served in the Armed Forces so your records can be updated.
+### Advance care planning
 
-[NHS healthcare for the Armed Forces community](https://www.nhs.uk/nhs-services/armed-forces-community/)
+Advance care planning gives you the chance to think about and discuss your wishes for future care.
 
-## Other information
+To discuss your future care with us, call [0161&nbsp;998&nbsp;5538](tel:01619985538) or use our [online request service](/appointments/).
 
-Find information from [NHS Conditions A to Z](https://www.nhs.uk/conditions/) and [NHS Medicines A to Z](https://www.nhs.uk/medicines/) on our [health information page](/health-information/).
+Read more about [planning ahead for your care](https://www.nhs.uk/tests-and-treatments/end-of-life-care/planning-ahead/why-plan-ahead/) on the NHS website.
+
+## Services outside the practice
+
+There are many health and care services available across Greater Manchester. Some of these can be accessed without a referral from your GP.
+
+The Greater Manchester integrated care website has an A–Z list of services. You can find out what support is available and how to access it.
+
+[Find a health or care service in Greater Manchester](https://gmintegratedcare.org.uk/find-a-service/).
+
+### Minor illnesses
+
+Your local pharmacy may be able to help with minor illnesses without the need for a GP appointment.
+
+[Find out about the minor ailments scheme](https://gmintegratedcare.org.uk/find-a-service/type/minor-ailments/).
+
+### Bowel cancer screening
+
+Bowel cancer screening helps find signs of bowel cancer before you have symptoms.
+
+Screening uses a simple test kit that you can use at home.
+
+Read more about [bowel cancer screening](https://www.nhs.uk/tests-and-treatments/bowel-cancer-screening/) on the NHS website.
+
+## Armed Forces and veterans
+
+The Park Medical Centre is an accredited Veteran Friendly practice.
+
+If you have served in the Armed Forces, please tell reception so we can update your medical record.
+
+Read more about [NHS healthcare for the Armed Forces community](https://www.nhs.uk/nhs-services/armed-forces-community/).
+
+## Private services and fees
+
+Some services are not covered by the NHS. You may need to pay for these.
+
+Contact reception to check fees and availability before requesting a private service.
+
+Read more about our [private services and fees](/private-services/).
